@@ -1,49 +1,7 @@
 {
-  "updatedAt": "2026-12-09T19:40:13.083Z",
+  "updatedAt": "2026-12-10T12:00:48.148Z",
   "owner": "TanchiPanda",
   "repos": [
-    {
-      "name": "r6t5-docs-community",
-      "contributors": [
-        {
-          "login": "TanchiPanda",
-          "avatar_url": "https://avatars.githubusercontent.com/u/159755169?v=4"
-        }
-      ],
-      "full": "TanchiPanda/r6t5-docs-community",
-      "url": "https://github.com/TanchiPanda/r6t5-docs-community",
-      "stars": 1,
-      "forks": 0,
-      "stargazers": []
-    },
-    {
-      "name": "r6t5-docs-docker",
-      "contributors": [
-        {
-          "login": "TanchiPanda",
-          "avatar_url": "https://avatars.githubusercontent.com/u/159755169?v=4"
-        }
-      ],
-      "full": "TanchiPanda/r6t5-docs-docker",
-      "url": "https://github.com/TanchiPanda/r6t5-docs-docker",
-      "stars": 0,
-      "forks": 0,
-      "stargazers": []
-    },
-    {
-      "name": "r6t5-docs",
-      "contributors": [
-        {
-          "login": "TanchiPanda",
-          "avatar_url": "https://avatars.githubusercontent.com/u/159755169?v=4"
-        }
-      ],
-      "full": "TanchiPanda/r6t5-docs",
-      "url": "https://github.com/TanchiPanda/r6t5-docs",
-      "stars": 0,
-      "forks": 0,
-      "stargazers": []
-    },
     {
       "name": "r6t5hubacc",
       "contributors": [
